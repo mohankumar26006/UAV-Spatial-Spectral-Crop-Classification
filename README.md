@@ -21,7 +21,7 @@ The original baseline applies spatial_gate to both branches. The registered spec
 
 ## Research scope
 
-This release contains the model definition and a smoke test. Training, preprocessing, weights and imagery are excluded. For real predictions, train the model with labeled patches and retain the class mapping and normalization statistics. Separate training and evaluation regions before extracting patches to prevent overlapping pixels across splits.
+The [research notebook](Spatial_Spectral_Mamba_Crop_Classification.ipynb) contains preprocessing, training, and evaluation experiments. It is a session history with repeated setup steps and alternative model definitions. Run selected sections in Colab. The local workspace at `/content/uav_workspace/project` is temporary. Supply the data and any required checkpoints separately and save your work before disconnecting. The Fold 5 log is historical. Weights and imagery are excluded. For real predictions, train the model with labeled patches and retain the class mapping and normalization statistics. Separate training and evaluation regions before extracting patches to prevent overlapping pixels across splits.
 
 ## Dataset and license
 
